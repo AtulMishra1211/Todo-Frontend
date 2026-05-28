@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Smooth global transition for interactive elements */
+button, input, textarea, a {
+  @apply transition-all duration-200 ease-in-out;
+}
